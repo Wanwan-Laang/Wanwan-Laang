@@ -1,18 +1,10 @@
-  # Wenwen (Winston) Leng
+# Wenwen (Winston) Leng
 
-  <h2 align="left">Hi 👋! I'm Wenwen Leng, a PhD student at UIUC in computational nuclear materials 🚀</h2>
+## Hi 👋 I'm Winston!
 
-  ###
+I'm a PhD student at the University of Illinois Urbana-Champaign (UIUC), working on computational nuclear materials. My research combines physics-informed machine learning with atomistic simulations to study nuclear materials.
 
-  <p align="center">
-    <a href="https://github.com/Wanwan-Laang?tab=repositories">Explore my repositories and contribution activity on GitHub →</a>
-  </p>
-
-  ###
-
-  <img align="right" height="150" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExdG1tbmV0ZWJrZXloc253bjJsMnlzc3dmZ2p3MTRrMGVqMTJlZW9lMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/zZC2AqB84z7zFnlkbF/giphy.gif"  />
-
-  ### Affiliated and Interested
+### Communities & Interests
 
   <div align="left">
     <a href="https://ans.npre.illinois.edu/" target="_blank">
@@ -56,8 +48,7 @@
     </a>
   </div>
 
-
-  ### Personal Network
+### Connect with Me
 
   <div align="left">
     <a href="https://npre.illinois.edu/" target="_blank">
@@ -80,15 +71,11 @@
     </a>
   </div>
 
-  ###
-
   <div align="center">
     <img src="https://raw.githubusercontent.com/Wanwan-Laang/Wanwan-Laang/output/github-contribution-grid-snake.svg" alt="Snake animation" />
   </div>
 
-  ###
-
-  ## 🧮 Weekly Workload Overview
+## 🧮 Weekly Workload Overview
 
   <!--START_SECTION:waka-->
 
@@ -112,5 +99,3 @@ Bash                  20 mins             ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜�
 ~~~
 
 <!--END_SECTION:waka-->
-
-  <br clear="both" />
