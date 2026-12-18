@@ -2,7 +2,15 @@
 
 ## Hi 👋 I'm Winston!
 
-I'm a PhD student at the University of Illinois Urbana-Champaign (UIUC), working on computational nuclear materials. My research combines physics-informed machine learning with atomistic simulations to study nuclear materials.
+I'm a Research Associate in the Department of Physics and Materials at The Hong Kong Polytechnic University, working with Prof. Yong Wang. I hold an M.S. in Nuclear Engineering from the University of Illinois Urbana-Champaign.
+
+My research combines atomistic simulations, active learning, and machine-learned interatomic potentials to study transport, local ordering, and radiation effects in materials.
+
+- **Transport:** ion correlations and surface transport in superionic AgI, and lattice thermal transport in 3C-SiC.
+- **Local structure and interfaces:** vacancy ordering in high-entropy carbides and hydrogen retention in zirconium hydrides.
+- **Radiation effects:** irradiation displacement cascades in molten FLiBe.
+
+I work with DFT, molecular dynamics, and Monte Carlo sampling, using tools including VASP, LAMMPS, GPUMD, DeePMD-kit, and OVITO.
 
 ### Communities & Interests
 
