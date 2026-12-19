@@ -1,5 +1,7 @@
 # Wenwen (Winston) Leng
 
+<img align="right" height="150" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExdG1tbmV0ZWJrZXloc253bjJsMnlzc3dmZ2p3MTRrMGVqMTJlZW9lMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/zZC2AqB84z7zFnlkbF/giphy.gif" alt="Anya Forger animation" />
+
 ## Hi 👋 I'm Winston!
 
 I'm a Research Associate in the Department of Physics and Materials at The Hong Kong Polytechnic University, working with Prof. Yong Wang. I hold an M.S. in Nuclear Engineering from the University of Illinois Urbana-Champaign.
