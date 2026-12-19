@@ -6,13 +6,28 @@
 
 I'm a Research Associate in the Department of Physics and Materials at The Hong Kong Polytechnic University, working with Prof. Yong Wang. I hold an M.S. in Nuclear Engineering from the University of Illinois Urbana-Champaign.
 
-My research combines atomistic simulations, active learning, and machine-learned interatomic potentials to study transport, local ordering, and radiation effects in materials.
+My research combines atomistic simulations, active learning, and machine-learned interatomic potentials to investigate how defects, structural disorder, and atomic-scale dynamics govern material behavior, with a long-term interest in nuclear and fusion materials.
 
-- **Transport:** ion correlations and surface transport in superionic AgI.
-- **Local structure and interfaces:** vacancy ordering in high-entropy carbides and hydrogen retention in zirconium hydrides.
-- **Radiation effects:** irradiation displacement cascades in molten FLiBe.
+### Research Interests
 
-I work with DFT, molecular dynamics, and Monte Carlo sampling, using tools including VASP, LAMMPS, GPUMD, DeePMD-kit, and OVITO.
+**Defects & Structural Disorder** · **Diffusion & Ion Transport** · **Radiation Effects** · **Machine-Learned Potentials**
+
+### Selected Research Projects
+
+<img src="./images/research-projects.svg" alt="Schematic project cards for superionic AgI, high-entropy carbides, zirconium hydrides, and molten FLiBe" />
+
+*Illustrative schematics for the research topics.*
+
+- **Superionic AgI** — Ion correlations and surface transport.
+- **High-Entropy Carbides** — Composition-dependent intrinsic vacancy ordering.
+- **Zirconium Hydrides** — Hydrogen retention at microstructural interfaces.
+- **Molten FLiBe** — Radiation-induced displacement cascades.
+
+### Computational Methods & Tools
+
+**Methods:** DFT · Molecular dynamics · Monte Carlo · Active learning
+
+**Software:** VASP · LAMMPS · GPUMD · DeePMD-kit · OVITO
 
 ### Communities & Interests
 
