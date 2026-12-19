@@ -14,14 +14,18 @@ My research combines atomistic simulations, active learning, and machine-learned
 
 ### Selected Research Projects
 
-<img src="./images/research-projects.svg" alt="Schematic project cards for superionic AgI, high-entropy carbides, zirconium hydrides, and molten FLiBe" />
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="./images/project-agi.svg" width="100%" alt="Superionic AgI schematic" /><br /><strong>Superionic AgI</strong><br />Ion correlations and surface transport.</td>
+    <td width="50%" valign="top"><img src="./images/project-carbides.svg" width="100%" alt="High-Entropy Carbides schematic" /><br /><strong>High-Entropy Carbides</strong><br />Composition-dependent intrinsic vacancy ordering.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="./images/project-hydrides.svg" width="100%" alt="Zirconium Hydrides schematic" /><br /><strong>Zirconium Hydrides</strong><br />Hydrogen retention at microstructural interfaces.</td>
+    <td width="50%" valign="top"><img src="./images/project-flibe.svg" width="100%" alt="Molten FLiBe schematic" /><br /><strong>Molten FLiBe</strong><br />Radiation-induced displacement cascades.</td>
+  </tr>
+</table>
 
 *Illustrative schematics for the research topics.*
-
-- **Superionic AgI** — Ion correlations and surface transport.
-- **High-Entropy Carbides** — Composition-dependent intrinsic vacancy ordering.
-- **Zirconium Hydrides** — Hydrogen retention at microstructural interfaces.
-- **Molten FLiBe** — Radiation-induced displacement cascades.
 
 ### Computational Methods & Tools
 
