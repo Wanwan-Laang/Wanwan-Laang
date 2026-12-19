@@ -52,7 +52,7 @@ I work with DFT, molecular dynamics, and Monte Carlo sampling, using tools inclu
     </a>
   <img width="12" />
     <a href="https://www.illiniswing.org/" target="_blank">
-      Illini Swing Society
+      <img src="https://images.squarespace-cdn.com/content/v1/5f482c63e06b00272ac2f95b/1598566061563-H3IJHANL8BFSKTHP8LKS/favicon.ico" height="50" alt="Illini Swing Society" />
     </a>
   </div>
 
