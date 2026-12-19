@@ -1,20 +1,14 @@
 # Wenwen (Winston) Leng
 
-<table>
-  <tr>
-    <td>
-      <h2>Hi 👋 I'm Winston!</h2>
-      <p>I'm a Research Associate in the Department of Physics and Materials at The Hong Kong Polytechnic University, working with Prof. Yong Wang. I hold an M.S. in Nuclear Engineering from the University of Illinois Urbana-Champaign.</p>
-    </td>
-    <td align="center" width="115">
-      <img width="100" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExdG1tbmV0ZWJrZXloc253bjJsMnlzc3dmZ2p3MTRrMGVqMTJlZW9lMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/zZC2AqB84z7zFnlkbF/giphy.gif" alt="Anya Forger animation" />
-    </td>
-  </tr>
-</table>
+<img align="right" width="90" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExdG1tbmV0ZWJrZXloc253bjJsMnlzc3dmZ2p3MTRrMGVqMTJlZW9lMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/zZC2AqB84z7zFnlkbF/giphy.gif" alt="Anya Forger animation" />
+
+## Hi 👋 I'm Winston!
+
+I'm a Research Associate in the Department of Physics and Materials at The Hong Kong Polytechnic University, working with Prof. Yong Wang. I hold an M.S. in Nuclear Engineering from the University of Illinois Urbana-Champaign.
 
 My research combines atomistic simulations, active learning, and machine-learned interatomic potentials to study transport, local ordering, and radiation effects in materials.
 
-- **Transport:** ion correlations and surface transport in superionic AgI, and lattice thermal transport in 3C-SiC.
+- **Transport:** ion correlations and surface transport in superionic AgI.
 - **Local structure and interfaces:** vacancy ordering in high-entropy carbides and hydrogen retention in zirconium hydrides.
 - **Radiation effects:** irradiation displacement cascades in molten FLiBe.
 
@@ -22,42 +16,11 @@ I work with DFT, molecular dynamics, and Monte Carlo sampling, using tools inclu
 
 ### Communities & Interests
 
-<table>
-  <tr>
-    <td align="center" valign="middle"><a href="https://ans.npre.illinois.edu/" target="_blank">
-      <img src="https://raw.githubusercontent.com/Wanwan-Laang/Wanwan-Laang/main/images/ANS.jpg" height="40" alt="American Nuclear Society University of Illinois chapter" />
-    </a></td>
-    <td align="center" valign="middle"><a href="https://github.com/brucefan1983/GPUMD" target="_blank">
-      <img src="https://raw.githubusercontent.com/brucefan1983/GPUMD/master/logo/logo-main-arctic.png" height="40" alt="GPUMD GitHub" />
-    </a></td>
-    <td align="center" valign="middle"><a href="https://www.apa.org/" target="_blank">
-      <img src="https://raw.githubusercontent.com/Wanwan-Laang/Wanwan-Laang/main/images/APA.svg" height="40" alt="American Psychological Association" />
-    </a></td>
-    <td align="center" valign="middle"><a href="https://www.cstam.org.cn/index.html" target="_blank">
-      <img src="https://raw.githubusercontent.com/Wanwan-Laang/Wanwan-Laang/main/images/CSTAM.png" height="40" alt="The Chinese Society of Theoretical Applied Mechanics" />
-    </a></td>
-    <td align="center" valign="middle"><a href="https://github.com/deepmodeling" target="_blank">
-      <img src="https://avatars.githubusercontent.com/u/32671488" height="40" alt="DeepMD-kit GitHub" />
-    </a></td>
-  </tr>
-  <tr>
-    <td align="center" valign="middle"><a href="https://publish.illinois.edu/uiuc-wildlifesociety/" target="_blank">
-      <img src="https://raw.githubusercontent.com/Wanwan-Laang/Wanwan-Laang/main/images/TWS.jpg" height="40" alt="The Wildlife Society at UIUC" />
-    </a></td>
-    <td align="center" valign="middle"><a href="https://one.illinois.edu/squirrelandbirdwatchingclub/home/" target="_blank">
-      <img src="https://raw.githubusercontent.com/Wanwan-Laang/Wanwan-Laang/main/images/Squirrel.png" height="40" alt="Squirrel and Bird Watching Club" />    
-    </a></td>
-    <td align="center" valign="middle"><a href="https://www.gaggle.fun/" target="_blank">
-      <img src="https://o.qoo-img.com/ggpht/2l652ZLy6I_sz1hYKEKHxAlIt65gQfXqBSRLF3WCSxj_51_i_xUyxuRxY6r5ionKJHQ" height="40" alt="Goose Goose Duck" />
-    </a></td>
-    <td align="center" valign="middle"><a href="https://uiuchksa.com/" target="_blank">
-      <img src="https://raw.githubusercontent.com/Wanwan-Laang/Wanwan-Laang/main/images/HKSA.png" height="40" alt="HKSA UIUC" />
-    </a></td>
-    <td align="center" valign="middle"><a href="https://www.illiniswing.org/" target="_blank">
-      <img src="https://images.squarespace-cdn.com/content/v1/5f482c63e06b00272ac2f95b/1598566061563-H3IJHANL8BFSKTHP8LKS/favicon.ico" height="40" alt="Illini Swing Society" />
-    </a></td>
-  </tr>
-</table>
+<div align="left">
+  <a href="https://ans.npre.illinois.edu/" target="_blank"> <img src="https://raw.githubusercontent.com/Wanwan-Laang/Wanwan-Laang/main/images/ANS.jpg" height="40" alt="American Nuclear Society University of Illinois chapter" /> </a>&nbsp;&nbsp;<a href="https://github.com/brucefan1983/GPUMD" target="_blank"> <img src="https://raw.githubusercontent.com/brucefan1983/GPUMD/master/logo/logo-main-arctic.png" height="40" alt="GPUMD GitHub" /> </a>&nbsp;&nbsp;<a href="https://www.apa.org/" target="_blank"> <img src="https://raw.githubusercontent.com/Wanwan-Laang/Wanwan-Laang/main/images/APA.svg" height="40" alt="American Psychological Association" /> </a>&nbsp;&nbsp;<a href="https://www.cstam.org.cn/index.html" target="_blank"> <img src="https://raw.githubusercontent.com/Wanwan-Laang/Wanwan-Laang/main/images/CSTAM.png" height="40" alt="The Chinese Society of Theoretical Applied Mechanics" /> </a>&nbsp;&nbsp;<a href="https://github.com/deepmodeling" target="_blank"> <img src="https://avatars.githubusercontent.com/u/32671488" height="40" alt="DeepMD-kit GitHub" /> </a>
+  <br />
+  <a href="https://publish.illinois.edu/uiuc-wildlifesociety/" target="_blank"> <img src="https://raw.githubusercontent.com/Wanwan-Laang/Wanwan-Laang/main/images/TWS.jpg" height="40" alt="The Wildlife Society at UIUC" /> </a>&nbsp;&nbsp;<a href="https://one.illinois.edu/squirrelandbirdwatchingclub/home/" target="_blank"> <img src="https://raw.githubusercontent.com/Wanwan-Laang/Wanwan-Laang/main/images/Squirrel.png" height="40" alt="Squirrel and Bird Watching Club" /> </a>&nbsp;&nbsp;<a href="https://www.gaggle.fun/" target="_blank"> <img src="https://o.qoo-img.com/ggpht/2l652ZLy6I_sz1hYKEKHxAlIt65gQfXqBSRLF3WCSxj_51_i_xUyxuRxY6r5ionKJHQ" height="40" alt="Goose Goose Duck" /> </a>&nbsp;&nbsp;<a href="https://uiuchksa.com/" target="_blank"> <img src="https://raw.githubusercontent.com/Wanwan-Laang/Wanwan-Laang/main/images/HKSA.png" height="40" alt="HKSA UIUC" /> </a>&nbsp;&nbsp;<a href="https://www.illiniswing.org/" target="_blank"> <img src="https://images.squarespace-cdn.com/content/v1/5f482c63e06b00272ac2f95b/1598566061563-H3IJHANL8BFSKTHP8LKS/favicon.ico" height="40" alt="Illini Swing Society" /> </a>
+</div>
 
 ### Connect with Me
 
