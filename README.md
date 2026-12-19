@@ -12,27 +12,6 @@ My research combines atomistic simulations, active learning, and machine-learned
 
 **Defects & Structural Disorder** · **Diffusion & Ion Transport** · **Radiation Effects** · **Machine-Learned Potentials**
 
-### Selected Research Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top"><img src="./images/project-agi.svg" width="100%" alt="Superionic AgI schematic" /><br /><strong>Superionic AgI</strong><br />Ion correlations and surface transport.</td>
-    <td width="50%" valign="top"><img src="./images/project-carbides.svg" width="100%" alt="High-Entropy Carbides schematic" /><br /><strong>High-Entropy Carbides</strong><br />Composition-dependent intrinsic vacancy ordering.</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><img src="./images/project-hydrides.svg" width="100%" alt="Zirconium Hydrides schematic" /><br /><strong>Zirconium Hydrides</strong><br />Hydrogen retention at microstructural interfaces.</td>
-    <td width="50%" valign="top"><img src="./images/project-flibe.svg" width="100%" alt="Molten FLiBe schematic" /><br /><strong>Molten FLiBe</strong><br />Radiation-induced displacement cascades.</td>
-  </tr>
-</table>
-
-*Illustrative schematics for the research topics.*
-
-### Computational Methods & Tools
-
-**Methods:** DFT · Molecular dynamics · Monte Carlo · Active learning
-
-**Software:** VASP · LAMMPS · GPUMD · DeePMD-kit · OVITO
-
 ### Communities & Interests
 
 <div align="left">
